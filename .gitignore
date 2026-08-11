@@ -1,0 +1,6 @@
+# Python ignored files
+__pycache__/
+*.pyc
+venv/
+data/tasks.json
+.vscode/
